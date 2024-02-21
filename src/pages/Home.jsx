@@ -139,7 +139,7 @@ const Home = () => {
             <div className='p-10 bg-white'>
             <h1 className='md:w-8/12 font-extrabold text-2xl md:text-5xl py-2 text-[#519364] align-middle text-center flex m-auto'>Embrace your power & potential. Join us today!</h1>
             </div>
-            <footer className="bg-[#070D22] text-white text-center text-xl p-5">© Offa Tech Community {currentYear}.</footer>
+            <footer className="bg-[#070D22] text-white text-center text-xl p-4">© Offa Tech Community {currentYear}.</footer>
            
             </div>
         </div>
