@@ -3,16 +3,17 @@ import {Image} from "@nextui-org/react";
 
 const Images = ({image}) => {
     return (
-        <div className='my-auto p-4'
+        <div className='my-auto p-'
          data-aos="fade-up"
      data-aos-anchor-placement="top-bottom"
      data-aos-duration="1500"> 
-             <Image
+     <Image src={image} alt='Logo' className="w-full" />
+             {/* <Image
                  isZoomed
-                 className="w-full " 
+                 className="w-11/12 " 
                  alt="NextUI Fruit Image with Zoom"
                  src={image}
-                 />
+                 /> */}
         </div>
     );
 }

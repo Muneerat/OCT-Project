@@ -17,12 +17,12 @@ const Home = () => {
 
     const currentYear = new Date().getFullYear();
     return (
-        <div className='max-w-screen-2xl mx-auto bg-[] p- font-sans'>
-        <div className=" max-w-screen-2xl mx-auto">
-            <img src={Logo} alt='Logo' width={140} className="my-8" />
+        <div className='max-w-screen-2xl mx-auto font-sans'>
+        <div className=" max-w-screen-2xl mx-auto p-">
+            <img src={Logo} alt='Logo' width={140} className="my-8 p-6" />
             {/* Home section */}
-            <div className='md:flex justify-between m-2 gap-10'>
-                <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
+            <div className='md:flex justify-between gap-10 p-6'>
+                <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
                 <HeaderText text="Accelerate Your Success in Tech" /> 
                    <p>Apply now for our mentor-mentee program. Enhance your tech skills through structured guidance and collaboration.</p>
                 </div>
@@ -30,12 +30,12 @@ const Home = () => {
                 <Images image={Pic1} alt='' /> 
                 </div>
             </div>
-            <section className='w-full bg-repeat bg-auto p-2 md:p-10'  style={{
+            <section className='w-full bg-repeat bg-auto p-5'  style={{
             backgroundImage: `linear-gradient(rgba(238,238,238,0.5), rgba(238,238,238,0.5)), url(${backgroundImage})`,
             height: "auto",
           }}>
           {/* About section */}
-               <div className='md:flex my-12 gap-10'>
+               <div className='md:flex my- gap-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
                 <HeaderText text="About the Program" /> 
                    <p>Are you passionate about technology and eager to make an impact? Whether you're just starting out or have some experience, we have a place for you in our tech community.</p>
@@ -45,12 +45,12 @@ const Home = () => {
 
                 </div>
                 <div className="md:w-3/6 flex justify-center">
-                    <img src={About} alt='' className="md:w-3/5 p-4" />
+                    <img src={About} alt='' className="md:w-7/12 p-4" />
                 </div>
             </div>
             {/* Tech Fields section*/}
-            <div className='md:flex my-10 gap-10'>
-                <div className=" md:w-3/6 flex flex-col justify-center p-3 order-1">
+            <div className='md:flex my- gap-10'>
+                <div className=" md:w-3/6 flex flex-col justify-center p- order-1">
                 <HeaderText text="Tech Fields for the Program" /> 
                    <ul>
                    <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
@@ -74,12 +74,12 @@ const Home = () => {
                  <Images image={TechField} alt='' /> 
                 </div>
             </div>
-            {/* Mentor Requirements section */}
-            <div className='flex flex-col md:flex-row my-10 gap-10'>
-            <div className="md:w-3/6 flex p-5 max-[768px]:order-2">
+           {/* Mentor Requirements section */}
+            <div className='flex flex-col md:flex-row my- gap-10'>
+            <div className="md:w-3/6 flex max-[768px]:order-2 pt-10">
                  <Images image={Pic3} alt='' /> 
                 </div>
-                <div className=" md:w-3/6 flex flex-col justify-center p-3 max-[768px]:order-1">
+                <div className=" md:w-3/6 flex flex-col justify-center p- max-[768px]:order-1">
                 <HeaderText text="Mentor Requirements" /> 
                    <ListItem text="Minimum 2 years of professional experience in the chosen tech field." /> 
                    <ListItem text="Willingness to commit at least 2 hours per week for mentorship sessions." /> 
@@ -89,7 +89,7 @@ const Home = () => {
                 </div>
             </div>
             {/* Mentee Requirements */}
-            <div className='md:flex  my-10 gap-10'>
+            <div className='md:flex  my- gap-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
                 <HeaderText text=" Mentee Requirements" /> 
                    <ListItem text="Basic understanding of the chosen tech field." /> 
@@ -104,11 +104,11 @@ const Home = () => {
             </div>
                     {/* What to Expect */}
 
-            <div className='flex flex-col md:flex-row  my-10 gap-10'>
-            <div className="md:w-3/6 flex p-6 max-[768px]:order-2">
+            <div className='flex flex-col md:flex-row  my- gap-10'>
+            <div className="md:w-3/6 flex  max-[768px]:order-2">
                  <Images image={Pic5} alt='' />  
                 </div>
-                <div className=" md:w-3/6 flex flex-col justify-center p-3 max-[768px]:order-1">
+                <div className=" md:w-3/6 flex flex-col justify-center p- max-[768px]:order-1">
                 <HeaderText text="What to Expect" /> 
                    <ListItem text="Basic understanding of the chosen tech field." /> 
                    <ListItem text="Commitment to invest at least 5 hours per week in learning and completing assignments." /> 
@@ -121,7 +121,7 @@ const Home = () => {
         
             
             </section>
-            <div className='p-12 bg-white' data-aos="zoom-out">
+            <div className='p-12 bg-white'>
             <h1 className='md:w-8/12 font-extrabold text-2xl md:text-5xl py-2 text-[#519364] align-middle text-center flex m-auto'>Embrace your power & potential. Join us today!</h1>
             </div>
             <footer className="bg-[#070D22] text-white text-center text-xl p-4" >© Offa Tech Community {currentYear}.</footer>
