@@ -22,7 +22,7 @@ const Home = () => {
         <div className=" max-w-screen-2xl mx-auto p-">
             <img src={Logo} alt='Logo' width={140} className="my-8 p-6" />
             {/* Home section */}
-            <div className='md:flex justify-between gap-10 p-6'>
+            <div className='md:flex justify-between gap-10 p-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
                 <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
                    <p>
@@ -34,7 +34,7 @@ const Home = () => {
                 <Images image={Pic1} alt='' /> 
                 </div>
             </div>
-            <section className='w-full bg-repeat bg-auto p-5'  style={{
+            <section className='w-full bg-repeat bg-auto p-9'  style={{
             backgroundImage: `linear-gradient(rgba(238,238,238,0.5), rgba(238,238,238,0.5)), url(${backgroundImage})`,
             height: "auto",
           }}>
@@ -147,7 +147,7 @@ const Home = () => {
             
             </section>
             <div className='p-12 bg-white md:w-8/12 flex flex-col justify-center items-center mx-auto text-center'>
-            <h1 className=' font-extrabold text-2xl md:text-4xl py-2 text-[#519364]  '>Embrace your power & potential. </h1>
+            <h1 className=' font-extrabold text-2xl md:text-4xl py-2 text-[#070D22]  '>Embrace your power & potential. </h1>
             <Button text='Join us today!'/>
             </div>
             <footer className="bg-[#070D22] text-white text-center text-xl p-4" >© Offa Tech Community {currentYear}.</footer>
