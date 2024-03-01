@@ -11,6 +11,7 @@ import Images from '../components/Image';
 import { IoMdArrowDropright } from "react-icons/io";
 import ListItem from '../components/list';
 import HeaderText from '../components/headerText';
+import Button from '../components/button';
  
 
 const Home = () => {
@@ -23,8 +24,11 @@ const Home = () => {
             {/* Home section */}
             <div className='md:flex justify-between gap-10 p-6'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
-                <HeaderText text="Accelerate Your Success in Tech" /> 
-                   <p>Apply now for our mentor-mentee program. Enhance your tech skills through structured guidance and collaboration.</p>
+                <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
+                   <p>
+                   Are you ready to become the next expert in your field of tech in a very short period of time? Our mentor-mentee program is designed to enhance your tech skill through a tailored and structured guidance and collaboration. 
+                   </p>
+                   <Button text='Join us today!'/>
                 </div>
                 <div className="md:w-3/6">
                 <Images image={Pic1} alt='' /> 
@@ -38,14 +42,23 @@ const Home = () => {
                <div className='md:flex my- gap-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
                 <HeaderText text="About the Program" /> 
-                   <p>Are you passionate about technology and eager to make an impact? Whether you're just starting out or have some experience, we have a place for you in our tech community.</p>
-                  <p className='py-2'>you'll join a vibrant group of individuals who share your passion for tech and determination to succeed. Our supportive environment promotes creativity, inclusion, and growth.</p>
+                   <p>The program is a mentor-mentee structured program that allows you learn directly from 
+                   an expert who has walked the path you are trying master.
+                </p>
+                  <p className='py-2'>Whether you are an enthusiast, beginner, or intermediate, this program will 
+                  help you get to your desired level in a short period of time while avoiding unnecessary mistakes 
+                  because your mentor will be there to guide you.</p>
 
-                  <p>Each cohort runs for 3 months, providing ample time for meaningful interactions and significant progress in your chosen tech field.</p>
+                  <p>You'll also join a vibrant group of individuals who share same passion for tech and determination to succeed. 
+                  Our supportive environment promotes creativity, inclusion, and growth.</p>
+
+                  <p className='py-2'>Each cohort runs for 4 months (16 weeks), providing ample time for meaningful interactions 
+                  and significant progress in your chosen tech field.</p>
+
 
                 </div>
                 <div className="md:w-3/6 flex justify-center">
-                    <img src={About} alt='' className="md:w-7/12 p-4" />
+                    <img src={About} alt='' className="md:w-8/12 p-4" />
                 </div>
             </div>
             {/* Tech Fields section*/}
@@ -53,20 +66,32 @@ const Home = () => {
                 <div className=" md:w-3/6 flex flex-col justify-center p- order-1">
                 <HeaderText text="Tech Fields for the Program" /> 
                    <ul>
-                   <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
-                  <span className=''> Design: Revolutionize the digital world with vibrant and captivating designs. Get ready to embrace the future of design and unleash your power of aesthetics with creativity and functionality.</span>
+                   <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Cyber Security</span>
                   </li>
-                  <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
-                  <span className=''> Design: Revolutionize the digital world with vibrant and captivating designs. Get ready to embrace the future of design and unleash your power of aesthetics with creativity and functionality.</span>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Front-end Development</span>
                   </li>
-                  <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
-                  <span className=''> Design: Revolutionize the digital world with vibrant and captivating designs. Get ready to embrace the future of design and unleash your power of aesthetics with creativity and functionality.</span>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Back-end Programming</span>
                   </li>
-                  <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
-                  <span className=''> Design: Revolutionize the digital world with vibrant and captivating designs. Get ready to embrace the future of design and unleash your power of aesthetics with creativity and functionality.</span>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>UI/UX</span>
                   </li>
-                  <li className='flex'> <span><IoMdArrowDropright size={40} className='text-[#519364]'/> </span>
-                  <span className=''> Design: Revolutionize the digital world with vibrant and captivating designs. Get ready to embrace the future of design and unleash your power of aesthetics with creativity and functionality.</span>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Data Science</span>
+                  </li>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Machine Learning</span>
+                  </li>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Data Engineering</span>
+                  </li>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Video Editing</span>
+                  </li>
+                  <li className='flex'> <span><IoMdArrowDropright size={35} className='text-[#519364]'/> </span>
+                  <span className='py-1'>Graphics Design</span>
                   </li>
                    </ul>
                 </div>
@@ -81,7 +106,7 @@ const Home = () => {
                 </div>
                 <div className=" md:w-3/6 flex flex-col justify-center p- max-[768px]:order-1">
                 <HeaderText text="Mentor Requirements" /> 
-                   <ListItem text="Minimum 2 years of professional experience in the chosen tech field." /> 
+                   <ListItem text="Minimum of 2 years of professional experience in the chosen tech field." /> 
                    <ListItem text="Willingness to commit at least 2 hours per week for mentorship sessions." /> 
                    <ListItem text="Should have started their career in tech and not be a complete beginner." /> 
                    <ListItem text="Ability to provide guidance, support, and constructive feedback." /> 
@@ -92,6 +117,7 @@ const Home = () => {
             <div className='md:flex  my- gap-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
                 <HeaderText text=" Mentee Requirements" /> 
+                   <ListItem text="An indigene of Offa, Kwara State" /> 
                    <ListItem text="Basic understanding of the chosen tech field." /> 
                    <ListItem text="Commitment to invest at least 5 hours per week in learning and completing assignments." /> 
                    <ListItem text="Willingness to actively participate in mentorship sessions and seek guidance." /> 
@@ -110,10 +136,9 @@ const Home = () => {
                 </div>
                 <div className=" md:w-3/6 flex flex-col justify-center p- max-[768px]:order-1">
                 <HeaderText text="What to Expect" /> 
-                   <ListItem text="Basic understanding of the chosen tech field." /> 
-                   <ListItem text="Commitment to invest at least 5 hours per week in learning and completing assignments." /> 
-                   <ListItem text="Willingness to actively participate in mentorship sessions and seek guidance." /> 
-                   <ListItem text="Regular attendance in group check-ins and discussions." /> 
+                   <ListItem text="Tailored and structured learning, depending on your level." /> 
+                   <ListItem text="Mastery or close to mastery of the chosen tech field at the end of the cohort." /> 
+                   <ListItem text="Live sessions with experts." /> 
                 </div>
                 
               
@@ -121,8 +146,9 @@ const Home = () => {
         
             
             </section>
-            <div className='p-12 bg-white'>
-            <h1 className='md:w-8/12 font-extrabold text-2xl md:text-5xl py-2 text-[#519364] align-middle text-center flex m-auto'>Embrace your power & potential. Join us today!</h1>
+            <div className='p-12 bg-white md:w-8/12 flex flex-col justify-center items-center mx-auto text-center'>
+            <h1 className=' font-extrabold text-2xl md:text-4xl py-2 text-[#519364]  '>Embrace your power & potential. </h1>
+            <Button text='Join us today!'/>
             </div>
             <footer className="bg-[#070D22] text-white text-center text-xl p-4" >© Offa Tech Community {currentYear}.</footer>
            

@@ -4,7 +4,7 @@ const HeaderText = ({text}) => {
     return (
         <div>
               <h1 
-              className='font-extrabold md:text-5xl text-4xl py-4 text-[#519364]'
+              className='font-extrabold md:text-4xl text-4xl py-4 text-[#519364]'
               data-aos="fade-up-right" 
               >
                     {text}
