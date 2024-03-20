@@ -1,13 +1,15 @@
 import React from 'react';
 import {Image} from "@nextui-org/react";
 
-const Images = ({image}) => {
+const Images = ({image,
+                className,
+}) => {
     return (
         <div className='my-auto p-'
          data-aos="fade-up"
-     data-aos-anchor-placement="top-bottom"
-     data-aos-duration="1500"> 
-     <Image src={image} alt='Logo' className="w-full" />
+         data-aos-anchor-placement="top-bottom"
+        data-aos-duration="1500"> 
+     <Image src={image} alt='Logo' className={`w-full ${className}`} />
              {/* <Image
                  isZoomed
                  className="w-11/12 " 

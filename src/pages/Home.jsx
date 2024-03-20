@@ -19,10 +19,13 @@ const Home = () => {
     const currentYear = new Date().getFullYear();
     return (
         <div className='max-w-screen-2xl mx-auto font-sans'>
-        <div className=" max-w-screen-2xl mx-auto p-">
-            <img src={Logo} alt='Logo' width={140} className="my-8 p-6" />
+        <div className=" max-w-screen-2xl mx-auto p- ">
+        <div className=' shadow-xl '>
+        <img src={Logo} alt='Logo' width={110} className="ml-5 p-2" />
+        </div>
+           
             {/* Home section */}
-            <div className='md:flex justify-between gap-10 p-10'>
+            <div className='md:flex justify-between gap-10 p-7 z-[-10] mt-28'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
                 <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
                    <p>
@@ -31,7 +34,7 @@ const Home = () => {
                    <Button text='Join us today!'/>
                 </div>
                 <div className="md:w-3/6">
-                <Images image={Pic1} alt='' /> 
+                <Images image={Pic1} alt='' className='w-4/5'/> 
                 </div>
             </div>
             <section className='w-full bg-repeat bg-auto p-9'  style={{
@@ -58,7 +61,7 @@ const Home = () => {
 
                 </div>
                 <div className="md:w-3/6 flex justify-center">
-                    <img src={About} alt='' className="md:w-8/12 p-4" />
+                    <img src={About} alt='' className="md:w-7/12 p-4" />
                 </div>
             </div>
             {/* Tech Fields section*/}
@@ -96,7 +99,7 @@ const Home = () => {
                    </ul>
                 </div>
                   <div className="md:w-3/6 flex justify-center order-2">
-                 <Images image={TechField} alt='' /> 
+                 <Images image={TechField} alt='' className="p-4 w-4/5"/> 
                 </div>
             </div>
            {/* Mentor Requirements section */}
