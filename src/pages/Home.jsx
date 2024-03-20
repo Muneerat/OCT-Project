@@ -25,13 +25,17 @@ const Home = () => {
         </div>
            
             {/* Home section */}
-            <div className='md:flex justify-between gap-10 p-7 z-[-10] mt-28'>
+            <div className='md:flex justify-between gap-10 p-7 z-[-10] mt-4'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
                 <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
                    <p>
                    Are you ready to become the next expert in your field of tech in a very short period of time? Our mentor-mentee program is designed to enhance your tech skill through a tailored and structured guidance and collaboration. 
                    </p>
-                   <Button text='Join us today!'/>
+                   <div className='flex '>
+                   <Button text='Register as Mentee!'/> 
+                   <Button text='Volunteer as Mentor !' className='bg-[#] bg-[#070D22]'/>
+                   </div>
+                  
                 </div>
                 <div className="md:w-3/6">
                 <Images image={Pic1} alt='' className='w-4/5'/> 
