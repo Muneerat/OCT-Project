@@ -31,14 +31,14 @@ const Home = () => {
                    <p>
                    Are you ready to become the next expert in your field of tech in a very short period of time? Our mentor-mentee program is designed to enhance your tech skill through a tailored and structured guidance and collaboration. 
                    </p>
-                   <div className='flex '>
-                   <Button text='Register as Mentee!'/> 
-                   <Button text='Volunteer as Mentor !' className='bg-[#] bg-[#070D22]'/>
+                   <div className='flex md:flex-row flex-col w-full '>
+                   <Button text='Register as Mentee!' className='w-full md:w-fit'/> 
+                   <Button text='Volunteer as Mentor !' className='bg-[#] bg-[#070D22] w-full md:w-fit'/>
                    </div>
                   
                 </div>
-                <div className="md:w-3/6">
-                <Images image={Pic1} alt='' className='w-4/5'/> 
+                <div className="md:w-3/6 flex justify-center items-center m">
+                <Images image={Pic1} alt='' className='md:'/> 
                 </div>
             </div>
             <section className='w-full bg-repeat bg-auto p-9'  style={{
@@ -103,7 +103,7 @@ const Home = () => {
                    </ul>
                 </div>
                   <div className="md:w-3/6 flex justify-center order-2">
-                 <Images image={TechField} alt='' className="p-4 w-4/5"/> 
+                 <Images image={TechField} alt='' className="p-4 md:w-4/5"/> 
                 </div>
             </div>
            {/* Mentor Requirements section */}
