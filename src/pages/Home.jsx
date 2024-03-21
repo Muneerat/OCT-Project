@@ -25,7 +25,7 @@ const Home = () => {
         </div>
            
             {/* Home section */}
-            <div className='md:flex justify-between gap-10 p-7 z-[-10] mt-4'>
+            <div className='md:flex justify-between gap-10 p-5 md:p-7 z-[-10] mt-2'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
                 <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
                    <p>
@@ -37,11 +37,11 @@ const Home = () => {
                    </div>
                   
                 </div>
-                <div className="md:w-3/6 flex justify-center items-center m">
+                <div className="md:w-3/6 flex justify-center items-center m:">
                 <Images image={Pic1} alt='' className='md:'/> 
                 </div>
             </div>
-            <section className='w-full bg-repeat bg-auto p-9'  style={{
+            <section className='w-full bg-repeat bg-auto md:p-9 p-7'  style={{
             backgroundImage: `linear-gradient(rgba(238,238,238,0.5), rgba(238,238,238,0.5)), url(${backgroundImage})`,
             height: "auto",
           }}>
@@ -103,7 +103,7 @@ const Home = () => {
                    </ul>
                 </div>
                   <div className="md:w-3/6 flex justify-center order-2">
-                 <Images image={TechField} alt='' className="p-4 md:w-4/5"/> 
+                 <Images image={TechField} alt='' className="md:p-4 md:w-4/5"/> 
                 </div>
             </div>
            {/* Mentor Requirements section */}
