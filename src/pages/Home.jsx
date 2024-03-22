@@ -25,8 +25,8 @@ const Home = () => {
         </div>
            
             {/* Home section */}
-            <div className='md:flex justify-between gap-10 p-5 md:p-7 z-[-10] mt-2'>
-                <div className=" md:w-3/6 flex flex-col justify-center p-2 ">
+            <div className='md:flex justify-between  p-5 md:p-7 z-[-10] mt-2 max-w- mx-auto gap-10' >
+                <div className=" md:w-3/6 flex flex-col justify-center p-4 ">
                 <HeaderText text="Accelerate Your Success in Tech With Our 16 Weeks Program." /> 
                    <p>
                    Are you ready to become the next expert in your field of tech in a very short period of time? Our mentor-mentee program is designed to enhance your tech skill through a tailored and structured guidance and collaboration. 
@@ -45,7 +45,8 @@ const Home = () => {
             backgroundImage: `linear-gradient(rgba(238,238,238,0.5), rgba(238,238,238,0.5)), url(${backgroundImage})`,
             height: "auto",
           }}>
-          {/* About section */}
+          <div className='max-w-7xl m-auto'>
+              {/* About section */}
                <div className='md:flex my- gap-10'>
                 <div className=" md:w-3/6 flex flex-col justify-center p-3 ">
                 <HeaderText text="About the Program" /> 
@@ -59,7 +60,7 @@ const Home = () => {
                   <p>You'll also join a vibrant group of individuals who share same passion for tech and determination to succeed. 
                   Our supportive environment promotes creativity, inclusion, and growth.</p>
 
-                  <p className='py-2'>Each cohort runs for 4 months (16 weeks), providing ample time for meaningful interactions 
+                  <p className='py-2'>Each cohort runs for 3 months (12 weeks), providing ample time for meaningful interactions 
                   and significant progress in your chosen tech field.</p>
 
 
@@ -150,6 +151,8 @@ const Home = () => {
                 
               
             </div>
+          </div>
+        
         
             
             </section>
