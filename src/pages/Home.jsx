@@ -33,7 +33,7 @@ const Home = () => {
                    </p>
                    <div className='flex md:flex-row flex-col w-full '>
                    <Button text='Register as Mentee!' className='w-full md:w-fit'/> 
-                   <Button text='Volunteer as Mentor !' className='bg-[#] bg-[#070D22] w-full md:w-fit'/>
+                   <Button text='Volunteer as Mentor !' className=' w-full md:w-fit'/>
                    </div>
                   
                 </div>
