@@ -20,8 +20,9 @@ const Home = () => {
       <div className=" max-w-screen-2xl mx-auto p- ">
         <div className="flex items-center shadow-xl ">
           <img src={Logo} alt="Logo" width={90} className="ml-5 p-2" />
-          <HeaderText text="OFFA TECH COMMUNITY" className="text- text-lg" />
+          <HeaderText text="OFFA TECH COMMUNITY" className="text- text-lg font-Protest Guerrilla" />
         </div>
+
 
         {/* Home section */}
         <div className="md:flex justify-between  p-5 md:p-7 z-[-10] mt-2 max-w- mx-auto gap-10">
