@@ -20,7 +20,7 @@ const Home = () => {
       <div className=" max-w-screen-2xl mx-auto p- ">
         <div className="flex items-center shadow-xl ">
           <img src={Logo} alt="Logo" width={90} className="ml-5 p-2" />
-          <HeaderText text="OFFA TECH COMMUNITY" className="text- text-lg font-Protest Guerrilla" />
+          <HeaderText text="OFFA TECH. COMMUNITY" className=" font-normal text-lg font-display tracking-wider"   />
         </div>
 
 
