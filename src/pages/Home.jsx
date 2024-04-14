@@ -16,14 +16,12 @@ import ListItems from "../components/listItems";
 const Home = () => {
   const currentYear = new Date().getFullYear();
   return (
-    <div className="max-w-screen-2xl mx-auto font-sans">
-      <div className=" max-w-screen-2xl mx-auto p- ">
-        <div className="flex items-center shadow-xl ">
+    <div className=" mx-auto font-sans">
+        <div className="flex items-center shadow-xl w-full">
           <img src={Logo} alt="Logo" width={90} className="ml-5 p-2" />
           <HeaderText text="OFFA TECH. COMMUNITY" className=" font-normal text-lg font-display tracking-wider"   />
         </div>
-
-
+      <div className=" max-w-screen-2xl mx-auto p- ">
         {/* Home section */}
         <div className="md:flex justify-between  p-5 md:p-7 z-[-10] mt-2 max-w- mx-auto gap-10">
           <div className=" md:w-3/6 flex flex-col justify-center p-4 ">
@@ -158,10 +156,10 @@ const Home = () => {
           </h1>
           <Button text="Join us today!" className="bg-[#070D22]" />
         </div>
+      </div>
         <footer className="bg-[#070D22] text-white text-center text-xl p-4">
           © Offa Tech Community {currentYear}.
         </footer>
-      </div>
     </div>
   );
 };
