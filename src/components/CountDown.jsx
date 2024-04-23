@@ -42,7 +42,7 @@ const CountdownTimer = () => {
   });
 
   return (
-    <div className='flex flex-col md:flex-row justify-around  text-white items-center align-middle bg-[#1880de] h-24 font-bold text-2xl'>
+    <div className='flex flex-col md:flex-row justify-around  text-white items-center align-middle bg-[#1880de] h-24 font-bold text-base p-2 md:text-2xl'>
       <h1 className='font-bold'>Countdown to the end of registration</h1>
       <h1 className=''>
       {timerComponents.length ? timerComponents : <span>Registration Close!</span>}
