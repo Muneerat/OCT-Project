@@ -12,6 +12,7 @@ import ListItem from "../components/list";
 import HeaderText from "../components/headerText";
 import Button from "../components/button";
 import ListItems from "../components/listItems";
+import CountdownTimer from "../components/CountDown";
 
 const Home = () => {
   const currentYear = new Date().getFullYear();
@@ -21,6 +22,7 @@ const Home = () => {
           <img src={Logo} alt="Logo" width={90} className="ml-5 p-2" />
           <HeaderText text="OFFA TECH. COMMUNITY" className=" font-normal text-lg font-display tracking-wider"   />
         </div>
+        
       <div className=" max-w-screen-2xl mx-auto p- ">
         {/* Home section */}
         <div className="md:flex justify-between  p-5 md:p-7 z-[-10] mt-2 max-w- mx-auto gap-10">
@@ -46,6 +48,10 @@ const Home = () => {
           <div className="md:w-3/6 flex justify-center items-center m:">
             <Images image={Pic1} alt="" className="md:" />
           </div>
+        </div>
+        {/* Reg  section */}
+        <div className="">
+          <CountdownTimer />
         </div>
         <section
           className="w-full bg-repeat bg-auto md:p-9 p-7"
