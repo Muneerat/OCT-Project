@@ -42,6 +42,8 @@ const Home = () => {
               <Button
                 text="Volunteer as Mentor !"
                 className=" w-full md:w-fit bg-[#1880de]"
+                btn="cursor-not-allowed"
+                link="pointer-events-none"
               />
             </div>
           </div>
