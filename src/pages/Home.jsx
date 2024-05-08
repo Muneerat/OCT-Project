@@ -38,6 +38,8 @@ const Home = () => {
               <Button
                 text="Register as Mentee!"
                 className="w-full md:w-fit bg-[#1880de]"
+                btn="cursor-not-allowed"
+                link="pointer-events-none"
               />
               <Button
                 text="Volunteer as Mentor !"
@@ -162,7 +164,8 @@ const Home = () => {
           <h1 className=" font-extrabold text-2xl md:text-4xl py-2 text-[#070D22]  ">
             Embrace your power & potential.{" "}
           </h1>
-          <Button text="Join us today!" className="bg-[#070D22]" />
+          <Button text="Join us today!" className="bg-[#070D22]" btn="cursor-not-allowed"
+                link="pointer-events-none"/>
         </div>
       </div>
         <footer className="bg-[#070D22] text-white text-center text-xl p-4">
